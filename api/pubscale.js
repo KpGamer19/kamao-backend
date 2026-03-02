@@ -18,7 +18,7 @@ const db = admin.firestore();
 module.exports = async (req, res) => {
   // PubScale will send these in the URL
   const uid = req.query.uid || req.query.user_id;
-  const reward = req.query.reward;
+  const reward = req.query.value;
 
   if (!uid || !reward) {
     return res.status(400).send("Error: Missing User ID or Reward Amount");
